@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Vogue Closet journey</title>
+<meta name="description" content="Follow The Vogue Closet's path from last place to first in the Entrepreneur Simulation, stop by stop, while the team presents.">
+<meta property="og:title" content="The Vogue Closet: from last place to first">
+<meta property="og:description" content="Follow our path, stop by stop, from last place to first of six teams.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='44' font-weight='700' fill='%23fff' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0d0f);--ink:light-dark(#0c0c0d,#f3f3f1);--soft:light-dark(#f2f2f0,#18181b);--soft2:light-dark(#e5e5e1,#25252a);--line:light-dark(#d9d9d5,#33333a);--mute:light-dark(#55555b,#a9a9b0);--blue:#1e26f4;--bink:light-dark(#1e26f4,#a7aaff);--red:#b3122b;--rsoft:light-dark(#fdecee,#2b1316);--rink:light-dark(#b3122b,#ff9a9a);--gl:light-dark(#111,#8a8a92);--y1:light-dark(#c4c4c9,#4a4a52);--y2:light-dark(#7c7c83,#8b8b93);--y3:var(--ink);--serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;--sans:"Jost","Futura","Avenir Next",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.08;margin:0}
+p{margin:0}
+[hidden]{display:none!important}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--bink);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:500;text-decoration:none}
+.mute{color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;height:56px;padding:0 max(4vw,16px)}
+.mark{font:700 16px/1 var(--serif);text-transform:uppercase;white-space:nowrap;text-decoration:none;color:inherit;flex:none}
+.chips{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;display:flex;align-items:center;min-height:38px;padding:0 12px;border-radius:999px;color:var(--mute);text-decoration:none;font-size:15px;white-space:nowrap}
+.chips a[aria-current]{background:var(--ink);color:var(--bg)}
+.prog{height:3px;background:var(--soft2)}.prog i{display:block;height:100%;width:0;background:var(--blue)}
+</style>
+<nav class="top" aria-label="Chapters">
+<div class="bar"><a class="mark" href="#cover">The Vogue Closet</a>
+<div class="chips" id="chips"><a href="#start" data-ch="0">Start</a><a href="#ch1" data-ch="1">1 The bet</a><a href="#ch2" data-ch="2">2 Turnaround</a><a href="#ch3" data-ch="3">3 Brand &amp; money</a><a href="#ch4" data-ch="4">4 Reputation</a><a href="#ch5" data-ch="5">5 Next collection</a><a href="#finish" data-ch="6">Finish</a></div></div>
+<div class="prog" aria-hidden="true"><i id="prog"></i></div>
+</nav>
+
+<style>
+.hero{padding:clamp(36px,6vw,84px) max(4vw,16px) 24px;max-width:1180px;margin:0 auto;display:grid;gap:26px clamp(28px,4vw,60px);grid-template-areas:"a" "f" "b"}
+.ha{grid-area:a}.hf{grid-area:f;margin:0}.hb{grid-area:b}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-areas:"a f" "b f";row-gap:0;align-items:center}.ha{align-self:end}.hb{align-self:start}}
+.kick{font-size:15px;color:var(--mute);margin-bottom:14px}
+.logo{display:inline-grid;justify-items:center;line-height:1}
+.logo .t,.logo .c{display:flex;align-items:center;gap:.8em;font:500 15px/1 var(--serif);letter-spacing:.5em;margin-right:-.5em;text-transform:uppercase}
+.logo .t::before,.logo .t::after,.logo .c::before,.logo .c::after{content:"";width:2.8em;height:1.5px;background:currentColor}
+.logo .v{font:800 clamp(64px,11vw,108px)/.86 var(--serif);letter-spacing:-.035em;text-transform:uppercase;margin:.08em 0 .1em}
+.hero h1{font-size:clamp(34px,5vw,52px);margin-top:28px;max-width:15ch}
+.lede{font-size:17px;color:var(--mute);margin-top:14px;max-width:46ch}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 22px}
+.facts span{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:15px}
+.facts .win{background:var(--blue);border-color:var(--blue);color:#fff}
+.rack{width:100%;height:auto;display:block}
+.rack .wl{fill:var(--soft)}.rack .fl{fill:var(--soft2)}
+.rack .bar{stroke:var(--ink);stroke-width:7;stroke-linecap:round;fill:none}
+.rack .hk{stroke:var(--ink);stroke-width:3;fill:none;stroke-linecap:round}
+.rack .tee{fill:light-dark(#fff,#ecece9);stroke:#111;stroke-width:2.5;stroke-linejoin:round}
+.rack .shirt{fill:#121214;stroke:var(--gl);stroke-width:2;stroke-linejoin:round}
+.rack .pant{fill:var(--blue)}
+.rack .tag{fill:var(--bg);stroke:var(--ink);stroke-width:1.5}.rack .tagb{fill:var(--blue)}
+.rack .hole{fill:var(--soft);stroke:var(--ink);stroke-width:1.5}
+.rack .str{stroke:var(--ink);stroke-width:1.5;fill:none}
+.rack .tl{font:500 19px var(--sans);fill:var(--mute)}.rack .tv{font:700 28px var(--serif);fill:var(--ink)}
+.rack .tlb{font:500 19px var(--sans);fill:rgba(255,255,255,.82)}.rack .tvb{font:700 28px var(--serif);fill:#fff}
+</style>
+<header class="hero" id="cover">
+<div class="ha">
+<p class="kick">Entrepreneur Simulation · Final presentation · 16 December 2026</p>
+<div class="logo" role="img" aria-label="The Vogue Closet"><span class="t">The</span><span class="v">Vogue</span><span class="c">Closet</span></div>
+<h1>Follow our path from last place to first</h1>
+</div>
+<div class="hb">
+<p class="lede">Scroll down the path while we present. Each stop is a moment from our three years running the store, and the chapters match the slides on stage.</p>
+<div class="facts"><span>Start: 6th of 6</span><span class="win">Finish: 1st of 6</span><span>Final score 92.8</span></div>
+<a class="btn" href="#start">Start the journey</a>
+<p class="mute" style="font-size:15px;margin-top:18px">Team 04: Hassan Masri, Nora Almutawa, Halah Alsalem, Reema Alsubaie and Layan Almarwani</p>
+</div>
+<figure class="hf">
+<svg class="rack" viewBox="0 0 520 460" role="img" aria-labelledby="rackt">
+<title id="rackt">A clothing rail with three garments. Their tags show yearly revenue: $509K in year 1, $656K in year 2 and $702K in year 3.</title>
+<defs>
+<path id="g1" d="M120 108Q150 126 180 108L214 120L238 160L212 172L204 156V282H96V156L88 172L62 160L86 120Z"/>
+<path id="g2" d="M232 110H288L322 124L338 252L316 256L306 162V300H214V162L204 256L182 252L198 124Z"/>
+<path id="g3" d="M322 112H418L432 330H380L370 172L360 330H308Z"/>
+<clipPath id="pc"><rect width="520" height="460" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#pc)">
+<rect class="wl" width="520" height="460"/>
+<rect class="fl" y="390" width="520" height="70"/>
+<ellipse cx="260" cy="401" rx="216" ry="8" style="fill:var(--ink);opacity:.13"/>
+<g style="fill:var(--ink);opacity:.07"><use href="#g1" transform="translate(12 12)"/><use href="#g2" transform="translate(12 12)"/><use href="#g3" transform="translate(12 12)"/></g>
+<path class="bar" d="M44 70H476M66 70V396M454 70V396M34 396H98M422 396H486"/>
+<path class="hk" d="M150 112V82Q150 60 164 62Q172 64 169 72"/>
+<path class="hk" d="M260 114V82Q260 60 274 62Q282 64 279 72"/>
+<path class="hk" d="M370 100V82Q370 60 384 62Q392 64 389 72"/>
+<path class="hk" d="M316 100H424" style="stroke-width:4"/>
+<use href="#g1" class="tee"/>
+<path d="M124 112Q150 131 176 112" style="fill:none;stroke:#111;stroke-width:1.5"/>
+<path d="M172 150L204 156V282H172Z" style="fill:#000;opacity:.07"/>
+<use href="#g2" class="shirt"/>
+<path d="M232 110L250 136L260 118ZM288 110L270 136L260 118Z" style="fill:#2c2c31"/>
+<path d="M260 122V300" style="stroke:#2c2c31;stroke-width:2"/>
+<g style="fill:#d6d6db"><circle cx="260" cy="152" r="3"/><circle cx="260" cy="186" r="3"/><circle cx="260" cy="220" r="3"/><circle cx="260" cy="254" r="3"/></g>
+<path d="M280 150L306 162V300H280Z" style="fill:#000;opacity:.35"/>
+<use href="#g3" class="pant"/>
+<rect x="322" y="112" width="96" height="16" style="fill:#151bc4"/>
+<path d="M398 128H419L432 330H410Z" style="fill:#0b109a;opacity:.5"/>
+<path d="M321 132L309 326" style="stroke:#8a8eff;stroke-width:3"/>
+<g style="fill:var(--ink)"><rect x="332" y="94" width="10" height="24" rx="2"/><rect x="398" y="94" width="10" height="24" rx="2"/></g>
+<path class="str" d="M170 282L150 333"/><path class="str" d="M278 300L260 345"/><path class="str" d="M370 172V357"/>
+<path class="tag" d="M114 322H186L202 338V402H98V338Z"/><circle class="hole" cx="150" cy="338" r="5"/>
+<text x="150" y="368" text-anchor="middle" class="tl">Year 1</text><text x="150" y="395" text-anchor="middle" class="tv">$509K</text>
+<path class="tag" d="M224 334H296L312 350V414H208V350Z"/><circle class="hole" cx="260" cy="350" r="5"/>
+<text x="260" y="380" text-anchor="middle" class="tl">Year 2</text><text x="260" y="407" text-anchor="middle" class="tv">$656K</text>
+<path class="tagb" d="M334 346H406L422 362V426H318V362Z"/><circle class="hole" cx="370" cy="362" r="5" style="stroke:none"/>
+<text x="370" y="392" text-anchor="middle" class="tlb">Year 3</text><text x="370" y="419" text-anchor="middle" class="tvb">$702K</text>
+</g>
+</svg>
+</figure>
+</header>
+
+<style>
+.journey{position:relative;max-width:1180px;margin:0 auto;padding:20px max(4vw,16px) 40px}
+.road{position:absolute;left:0;top:0;pointer-events:none;overflow:visible;z-index:0}
+.road .base{fill:none;stroke:var(--line);stroke-width:5;stroke-linecap:round;stroke-dasharray:1 13}
+.road .done{fill:none;stroke:var(--blue);stroke-width:5;stroke-linecap:round}
+.trav{position:absolute;left:0;top:0;width:36px;height:40px;margin:-22px 0 0 -18px;z-index:4;pointer-events:none;will-change:transform}
+.stop{position:relative;z-index:1;padding:16px 0 16px 62px}
+.node{position:absolute;left:4px;top:22px;width:40px;height:40px;border-radius:50%;background:var(--bg);border:2px solid var(--ink);display:grid;place-items:center;font:600 13px/1 var(--sans);z-index:2;transition:background .3s,color .3s,border-color .3s}
+.stop:nth-of-type(even) .node{left:22px}
+.node.on{background:var(--ink);color:var(--bg)}
+.card{background:var(--soft);border-radius:20px;padding:clamp(18px,3vw,28px);display:flex;flex-direction:column;gap:12px}
+.card h2{font-size:clamp(26px,3.6vw,36px)}
+.card h3{font-size:22px}
+.when{font-size:14px;color:var(--mute)}
+.sign .card{background:var(--ink);color:var(--bg);border-radius:14px;clip-path:polygon(0 0,calc(100% - 26px) 0,100% 50%,calc(100% - 26px) 100%,0 100%);padding-right:48px}
+.sign .card .when{color:inherit;opacity:.7}
+.sign h2{font-size:clamp(30px,4.4vw,44px)}
+.sign .by{font-weight:500}
+.start .card,.finish .card{background:var(--bg);border:1.5px solid var(--ink)}
+.finish .node{background:var(--blue);border-color:var(--blue);color:#fff}
+.flag{height:14px;border-radius:4px;background:repeating-conic-gradient(var(--ink) 0 25%,var(--bg) 0 50%) 0 0/14px 14px;border:1px solid var(--ink)}
+@media(min-width:980px){
+.stop{padding:22px 0;display:grid;grid-template-columns:minmax(0,1fr) 150px minmax(0,1fr)}
+.stop .card{grid-column:1;grid-row:1}
+.stop.R .card{grid-column:3}
+.node,.stop:nth-of-type(even) .node{left:calc(50% - 20px)}
+.stop .node{transform:translateX(-38px)}
+.stop.R .node{transform:translateX(38px)}
+.stop.wide .card,.stop.sign .card{grid-column:1/-1;margin-top:64px}
+.stop.wide .node,.stop.sign .node{transform:none}
+.stop.sign .card{justify-self:center;width:min(640px,100%)}
+}
+.list{margin:0;padding-left:20px;display:grid;gap:6px}
+.big{font:700 clamp(40px,6vw,60px)/1 var(--serif)}
+.big.b{color:var(--bink)}
+.row{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:baseline}
+.note{background:var(--rsoft);border-radius:12px;padding:14px 16px;font-size:15.5px}
+.note b{color:var(--rink)}
+.card .note{background:var(--bg)}
+.pill{display:inline-block;border-radius:999px;padding:3px 11px;font-size:13px;font-weight:600}
+.pill.b{background:var(--blue);color:#fff}.pill.r{background:var(--red);color:#fff}.pill.k{border:1.5px solid currentColor}
+</style>
+<main class="journey" id="journey">
+<svg class="road" id="road" aria-hidden="true"><path class="base" id="base"/><path class="done" id="done"/></svg>
+<div class="trav" id="trav" aria-hidden="true"><svg viewBox="0 0 40 44" width="36" height="40"><path d="M13 15v-3a7 7 0 0 1 14 0v3" fill="none" stroke="#1e26f4" stroke-width="3" stroke-linecap="round"/><rect x="5" y="14" width="30" height="27" rx="6" fill="#1e26f4" stroke="#fff" stroke-width="2"/><circle cx="14" cy="22" r="2" fill="#fff"/><circle cx="26" cy="22" r="2" fill="#fff"/></svg></div>
+
+<article class="stop start" id="start" data-ch="0"><span class="node">Start</span>
+<div class="card">
+<p class="when">Before quarter 1</p>
+<h2>We bought a long-standing family clothing store</h2>
+<p>$50,000 from our team plus $25,000 borrowed. Four decisions came first, and three of them could never be changed.</p>
+<ul class="list">
+<li><b>Name:</b> The Vogue Closet</li>
+<li><b>Location:</b> the Shopping Center, for parking, higher-spending shoppers and free flyer advertising</li>
+<li><b>Product line:</b> ultra-trendy at high prices, tops $28 and pants $38</li>
+<li><b>Financing:</b> a $25,000 private loan, interest-only, so we kept 100% ownership</li>
+</ul>
+</div></article>
+
+<article class="stop sign" id="ch1" data-ch="1"><span class="node">1</span>
+<div class="card"><p class="when">Chapter 1 of 5</p><h2>The bet</h2><p class="by">Presented by Hassan Masri</p></div></article>
+
+<style>
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tile{background:var(--red);color:#fff;border-radius:10px;padding:12px 13px;display:flex;flex-direction:column;gap:2px}
+.tile span{font-size:13.5px;opacity:.85}.tile b{font:600 22px/1.2 var(--sans)}
+.fixes{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.fixes li{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.2fr);gap:10px;align-items:center;background:var(--bg);border-radius:12px;padding:10px 14px}
+.fixes s{color:var(--mute);font-size:15px}.fixes em{font-style:normal;color:var(--bink);font-weight:600}
+</style>
+<article class="stop" id="q1" data-ch="1"><span class="node">Q1</span>
+<div class="card">
+<p class="when">Quarter 1 · Jan–Mar, year 1</p>
+<h2>Last place on every headline number</h2>
+<div class="tiles">
+<div class="tile"><span>Revenue</span><b>$67,046</b></div>
+<div class="tile"><span>Profit after tax</span><b>−$9,582</b></div>
+<div class="tile"><span>Stock price</span><b>$5.50</b></div>
+<div class="tile"><span>Tops in stock</span><b>8 days</b></div>
+</div>
+<p>We ordered too cautiously, spent nothing on promotion, and ranked 6th of 6.</p>
+<p class="note"><b>The shortcut that backfired.</b> Two fake cameras and a fake sign saved us $305. The next quarter, a 2 a.m. break-in cost $2,141.</p>
+</div></article>
+
+<article class="stop R" id="q2" data-ch="1"><span class="node">Q2</span>
+<div class="card">
+<p class="when">Quarter 2 · Apr–Jun, year 1</p>
+<h2>Four fixes, and revenue jumped 76%</h2>
+<ul class="fixes">
+<li><s>1,300 tops, 1,200 pants</s><em>→</em><b>3,000 tops, 2,700 pants</b></li>
+<li><s>Radio only, no promotion</s><em>→</em><b>Social media and a $5,000 promotion</b></li>
+<li><s>10-day returns</s><em>→</em><b>30-day returns</b></li>
+<li><s>No data on rivals</s><em>→</em><b>Market research reports</b></li>
+</ul>
+<div class="row"><span class="big b">+76%</span><span>revenue, to $118,016. Stock price $13.32.</span></div>
+<p class="note"><b>Cash lesson.</b> Buying all that stock pushed our cash down to the $2,000 minimum.</p>
+</div></article>
+
+<article class="stop sign" id="ch2" data-ch="2"><span class="node">2</span>
+<div class="card"><p class="when">Chapter 2 of 5</p><h2>The turnaround</h2><p class="by">Presented by Nora Almutawa</p></div></article>
+
+<article class="stop" id="q3" data-ch="2"><span class="node">Q3</span>
+<div class="card">
+<p class="when">Quarter 3 · Jul–Sep, year 1</p>
+<h2>First in revenue for the first time</h2>
+<p>We sourced 30% of our stock from a local cottage co-op, swapped radio for the community newspaper, and made our first $1,000 loan repayment.</p>
+<div class="row"><span class="big">$10.3K</span><span>profit, three times quarter 2</span></div>
+</div></article>
+
+<article class="stop R" id="q4" data-ch="2"><span class="node">Q4</span>
+<div class="card">
+<p class="when">Quarter 4 · Oct–Dec, year 1</p>
+<h2>Our first holiday peak</h2>
+<p>We opened 11 hours a day with 7 part-timers and ran radio, social media and the newspaper together.</p>
+<div class="row"><span class="big b">1st</span><span>in revenue, profit and stock price ($27.42)</span></div>
+</div></article>
+
+<article class="stop" id="q5" data-ch="2"><span class="node">Q5</span>
+<div class="card">
+<p class="when">Quarter 5 · Jan–Mar, year 2</p>
+<h2>Retail Citizen of the Year</h2>
+<p>We backed a scholarship, a youth employment programme and a concert ($684 in all), and the Rotary Club named us Retail Citizen of the Year.</p>
+<p class="note"><b>Our mistake.</b> We cut January stock too deep, and our tops sold out completely.</p>
+</div></article>
+
+<style>
+.seg{display:inline-flex;background:var(--bg);border-radius:999px;padding:4px;gap:2px;flex-wrap:wrap;align-self:start}
+.seg button{min-height:40px;padding:0 16px;border:0;border-radius:999px;background:none;color:var(--mute);font-weight:500}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.read{font-size:17px;min-height:27px}.read b{font-weight:600}
+.plot{position:relative;height:240px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;border-bottom:1px solid var(--line)}
+.col{position:relative;border:0;background:none;padding:0}
+.col .bar{position:absolute;left:10%;right:10%;background:var(--c);border-radius:4px 4px 0 0;transition:top .35s,height .35s}
+.col .neg{border-radius:0 0 4px 4px;background:var(--red)}
+.col[aria-pressed=true] .bar{background:var(--blue)}
+.col .v{position:absolute;left:50%;transform:translateX(-50%);font-size:13px;white-space:nowrap;color:var(--mute)}
+.col[aria-pressed=true] .v{color:var(--ink);font-weight:600}
+.zero{position:absolute;left:0;right:0;border-top:1px solid var(--line)}
+.qs,.yrs{display:grid;gap:5px;text-align:center;font-size:13px;color:var(--mute)}
+.qs{grid-template-columns:repeat(12,minmax(0,1fr));margin-top:-6px}
+.yrs{grid-template-columns:repeat(3,minmax(0,1fr))}
+.yrs span{border-top:2px solid var(--line);padding-top:4px}
+.years{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.yr{background:var(--bg);border-radius:14px;padding:14px 16px}
+.yr small{font-size:14px;color:var(--mute)}.yr b{display:block;font:700 30px/1.1 var(--serif);margin:2px 0}
+.yr.now{background:var(--ink);color:var(--bg)}.yr.now small{color:inherit;opacity:.7}
+</style>
+<article class="stop wide" id="view" data-ch="2"><span class="node">View</span>
+<div class="card">
+<p class="when">Looking back over all twelve quarters</p>
+<h2>Every year had the same rhythm, and a higher peak</h2>
+<p class="mute">Sales dip from January to March and peak in the holiday quarter. Tap a bar to see its quarter.</p>
+<div class="seg" role="group" aria-label="Measure"><button type="button" data-m="rev" aria-pressed="true">Revenue</button><button type="button" data-m="pro" aria-pressed="false">Profit</button><button type="button" data-m="stk" aria-pressed="false">Stock price</button></div>
+<p class="read" id="read" aria-live="polite"></p>
+<div class="plot" id="plot"></div>
+<div class="qs"><span>Q1</span><span>Q2</span><span>Q3</span><span>Q4</span><span>Q5</span><span>Q6</span><span>Q7</span><span>Q8</span><span>Q9</span><span>Q10</span><span>Q11</span><span>Q12</span></div>
+<div class="yrs"><span>Year 1</span><span>Year 2</span><span>Year 3</span></div>
+<div class="years">
+<div class="yr"><small>Year 1 revenue</small><b>$509K</b><small>$16.9K profit</small></div>
+<div class="yr"><small>Year 2 revenue · up 29%</small><b>$656K</b><small>$40.5K profit</small></div>
+<div class="yr now"><small>Year 3 revenue · up 7%</small><b>$702K</b><small>$48.4K profit</small></div>
+</div>
+</div></article>
+
+<style>
+.play{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.st{background:var(--bg);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.st small{font-size:14px;color:var(--mute)}.st h4{font-size:21px}
+.meter{height:9px;background:var(--soft);border-radius:999px;overflow:hidden;margin:6px 0 2px}.meter i{display:block;height:100%;background:var(--ink);border-radius:999px}
+.st.peak{background:var(--ink);color:var(--bg)}.st.peak small{color:inherit;opacity:.7}.st.peak .meter{background:rgba(127,127,127,.35)}.st.peak .meter i{background:var(--blue)}
+.st .rv{font:700 24px/1.1 var(--serif)}
+</style>
+<article class="stop R" id="playbook" data-ch="2"><span class="node">Y3</span>
+<div class="card">
+<p class="when">Year 3 · the plan we repeated</p>
+<h2>Our seasonal playbook</h2>
+<div class="play">
+<div class="st"><small>Jan–Mar</small><h4>Go lean</h4><div class="meter"><i style="width:41%"></i></div><p>2,900 units · 5 part-timers · 10 hours</p><p class="rv">$149K</p></div>
+<div class="st"><small>Apr–Jun</small><h4>Rebuild</h4><div class="meter"><i style="width:89%"></i></div><p>6,300 units · 6 part-timers · 10 hours</p><p class="rv">$172K</p></div>
+<div class="st"><small>Jul–Sep</small><h4>Stock up early</h4><div class="meter"><i style="width:100%"></i></div><p>7,100 units · 7 part-timers · 11 hours</p><p class="rv">$184K</p></div>
+<div class="st peak"><small>Oct–Dec</small><h4>Go all-in</h4><div class="meter"><i style="width:100%"></i></div><p>7,100 units · 7 part-timers · 11 hours · 30% sale</p><p class="rv">$197K</p></div>
+</div>
+</div></article>
+
+<article class="stop sign" id="ch3" data-ch="3"><span class="node">3</span>
+<div class="card"><p class="when">Chapter 3 of 5</p><h2>Brand and money</h2><p class="by">Presented by Halah Alsalem</p></div></article>
+
+<style>
+.brand{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
+.logocard{background:#fff;color:#0c0c0d;border:1px solid var(--line);border-radius:16px;display:grid;place-items:center;padding:30px 12px}
+.logocard .logo .v{font-size:56px}.logocard .logo .t,.logocard .logo .c{font-size:12px}
+.ad{background:var(--blue);color:#fff;border-radius:16px;display:grid;place-content:center;justify-items:center;padding:30px 18px;min-height:250px}
+.ad .ws{font:500 14px var(--sans);letter-spacing:.24em;margin-right:-.24em;text-transform:uppercase}
+.ad .p{font:600 72px/1 var(--sans);letter-spacing:-.02em;margin-top:4px}
+.ad hr{width:100%;border:0;border-top:2px solid rgba(255,255,255,.85);margin:10px 0 12px}
+.ad .o{font:600 72px/.9 var(--sans);text-transform:uppercase}
+.pt{display:flex;gap:14px;align-items:center}
+.pt b{font:700 44px/1 var(--serif);min-width:2.2em}
+</style>
+<article class="stop" id="brand" data-ch="3"><span class="node">$28</span>
+<div class="card">
+<p class="when">All twelve quarters</p>
+<h2>We never left the high price range</h2>
+<div class="brand">
+<div class="logocard"><div class="logo" role="img" aria-label="The Vogue Closet logo"><span class="t">The</span><span class="v">Vogue</span><span class="c">Closet</span></div></div>
+<div class="ad" role="img" aria-label="Our ad: weekend sale, 20% off"><p class="ws">Weekend sale</p><p class="p">20%</p><hr><p class="o">Off</p></div>
+</div>
+<div class="pt"><b>$28</b><span>Tops, every quarter</span></div>
+<div class="pt"><b>$37</b><span>Pants from Q3 ($38 before)</span></div>
+<p>We brought shoppers in with sales that grew from 10% to 30% off, never with cheaper tags. Logo and ad designed by our team.</p>
+</div></article>
+
+<style>
+.heat{display:grid;gap:7px}
+.hrow{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;align-items:center;font-size:15px}
+.hrow .lab{grid-column:1/-1;margin-top:4px}
+.hrow .c{height:24px;border-radius:5px;background:var(--bg);display:grid;place-items:center;font-size:12.5px;color:var(--mute)}
+.hrow .on{background:var(--ink);color:var(--bg)}.hrow .hot{background:var(--blue);color:#fff;font-weight:600}
+.hrow.hd .c{background:none;height:auto}
+</style>
+<article class="stop R" id="channels" data-ch="3"><span class="node">Ads</span>
+<div class="card">
+<p class="when">Where we advertised</p>
+<h2>Channels, quarter by quarter</h2>
+<div class="heat" id="heat"></div>
+<p>From Q2 we spent 9–13% of sales on marketing, above the usual 5–10%. That bought the highest revenue in the industry. We never used TV, a website, the campus paper or flyers.</p>
+</div></article>
+
+<style>
+.figs{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+.fig{border-top:2px solid var(--ink);padding-top:10px}
+.fig b{display:block;font:700 clamp(28px,3.4vw,36px)/1.05 var(--serif)}
+.fig span{font-size:14.5px;color:var(--mute)}
+.fig.lead b{color:var(--bink)}
+.divs{display:grid;gap:5px}
+.dv{display:grid;grid-template-columns:2.6em minmax(0,1fr) 4.8em;gap:8px;align-items:center;font-size:14.5px}
+.dv i{display:block;height:18px;background:var(--ink);border-radius:0 4px 4px 0}
+.dv:last-child i{background:var(--blue)}
+.dv span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+</style>
+<article class="stop" id="money" data-ch="3"><span class="node">$</span>
+<div class="card">
+<p class="when">The numbers</p>
+<h2>Profitable from Q2, debt-free by Q11</h2>
+<div class="figs">
+<div class="fig lead"><b>$105,839</b><span>Cumulative profit, 1st of 6</span></div>
+<div class="fig lead"><b>211.7%</b><span>Return on investment, 1st of 6</span></div>
+<div class="fig"><b>$45,600</b><span>Dividends from Q6 to Q12</span></div>
+<div class="fig"><b>$0</b><span>Debt after Q11, $38,778 repaid early</span></div>
+</div>
+<p style="font-weight:500">Dividends, every quarter from Q6</p>
+<div class="divs">
+<div class="dv"><span>Q6</span><i style="width:38%"></i><span>$4,000</span></div>
+<div class="dv"><span>Q7</span><i style="width:43%"></i><span>$4,500</span></div>
+<div class="dv"><span>Q8</span><i style="width:48%"></i><span>$5,000</span></div>
+<div class="dv"><span>Q9</span><i style="width:49%"></i><span>$5,100</span></div>
+<div class="dv"><span>Q10</span><i style="width:67%"></i><span>$7,000</span></div>
+<div class="dv"><span>Q11</span><i style="width:90%"></i><span>$9,500</span></div>
+<div class="dv"><span>Q12</span><i style="width:100%"></i><span>$10,500</span></div>
+</div>
+</div></article>
+
+<article class="stop sign" id="ch4" data-ch="4"><span class="node">4</span>
+<div class="card"><p class="when">Chapter 4 of 5</p><h2>The reputation</h2><p class="by">Presented by Reema Alsubaie</p></div></article>
+
+<style>
+.scn{font:500 clamp(20px,2.4vw,24px)/1.35 var(--serif)}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:center;gap:12px;text-align:left;min-height:52px;padding:10px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);font-size:16px}
+.opt::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;border:2px solid currentColor}
+.opt[aria-checked=true]{border-color:var(--ink)}
+.opt[aria-checked=true]::before{background:var(--blue);border-color:var(--blue);box-shadow:inset 0 0 0 3px var(--bg)}
+.opt.ours{border-color:var(--blue);background:var(--blue);color:#fff}
+.opt.ours::before{background:#fff;border-color:#fff;box-shadow:none}
+.ans{background:var(--blue);color:#fff;border-radius:16px;padding:20px;display:grid;gap:10px}
+.ans h3{font-size:26px}
+</style>
+<article class="stop wide" id="dilemma" data-ch="4"><span class="node">Vote</span>
+<div class="card">
+<p class="when">Quarter 2 · the ethical dilemma</p>
+<h2>Your turn: what would you do?</h2>
+<p class="scn">A school official offers to make your store the official supplier of school club uniforms, worth $3,000 to $5,000 in extra profit a year. Then he mentions his birthday, and that he has always wanted a country-club membership.</p>
+<div class="opts" id="opts" role="radiogroup" aria-label="Your choice">
+<button type="button" class="opt" role="radio" aria-checked="false" data-o="0">Buy him the club membership ($500)</button>
+<button type="button" class="opt" role="radio" aria-checked="false" data-o="1">Give him a $400 store credit</button>
+<button type="button" class="opt" role="radio" aria-checked="false" data-o="2">Give him a $200 store credit</button>
+<button type="button" class="opt" role="radio" aria-checked="false" data-o="3">Turn it down and report him</button>
+<button type="button" class="opt" role="radio" aria-checked="false" data-o="4">Turn it down and say nothing</button>
+</div>
+<button type="button" class="btn" id="reveal" style="align-self:start">Reveal what we did</button>
+<div class="ans" id="ans" hidden>
+<h3>We turned him down and reported him</h3>
+<p id="match"></p>
+<p><b>What it cost us:</b> he sued us for slander, the story made the front page, and we paid $400 in legal fees. We also gave up the contract.</p>
+<p><b>Why we would do it again:</b> a gift in exchange for a contract is a kickback. Saying nothing would have left him free to make the same offer to every store in town.</p>
+</div>
+</div></article>
+
+<style>
+.decs{display:grid;gap:8px}
+.dec{background:var(--bg);border-radius:12px;padding:12px 14px;display:grid;gap:2px}
+.dec header{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
+.dec b{font-weight:600}.dec p{font-size:15px;color:var(--mute)}
+</style>
+<article class="stop" id="tests" data-ch="4"><span class="node">8</span>
+<div class="card">
+<p class="when">Every special decision</p>
+<h2>Eight tests, one rule: never trade trust for profit</h2>
+<div class="decs">
+<div class="dec"><header><span>Q1 · Security</span><span class="pill r">Cost us</span></header><b>Fake cameras and a fake sign ($305)</b><p>A 2 a.m. break-in followed: $2,141 lost.</p></div>
+<div class="dec"><header><span>Q2 · Ethical dilemma</span><span class="pill k">Right, not free</span></header><b>Reported the school official</b><p>Slander suit and $400 in legal fees.</p></div>
+<div class="dec"><header><span>Q3 · Supplier offer</span><span class="pill b">Paid off</span></header><b>30% of stock from a local co-op</b><p>Good quality, a rebate and local jobs.</p></div>
+<div class="dec"><header><span>Q4 · Problem employee</span><span class="pill k">Held the line</span></header><b>Laid off the suspected part-timer</b><p>He denied it and offered to work unpaid. We kept the standard.</p></div>
+<div class="dec"><header><span>Q5 · Community support</span><span class="pill b">Paid off</span></header><b>Scholarship, youth jobs and a concert</b><p>Named Retail Citizen of the Year.</p></div>
+<div class="dec"><header><span>Q6 · Political cause</span><span class="pill b">Paid off</span></header><b>Stayed out of a senator's campaign</b><p>He lost; we had backed no one.</p></div>
+<div class="dec"><header><span>Q7 · Trademark claim</span><span class="pill b">Paid off</span></header><b>Fought it in court</b><p>Won, and kept our name for $1,500.</p></div>
+<div class="dec"><header><span>Q8 · Second store</span><span class="pill b">Paid off</span></header><b>Passed on the expansion</b><p>Q8 became our most profitable quarter.</p></div>
+</div>
+</div></article>
+
+<article class="stop sign" id="ch5" data-ch="5"><span class="node">5</span>
+<div class="card"><p class="when">Chapter 5 of 5</p><h2>The next collection</h2><p class="by">Presented by Layan Almarwani</p></div></article>
+
+<style>
+.shop{border:1.5px solid var(--ink);border-radius:20px;overflow:hidden;background:var(--bg)}
+.sh{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.sh .mark{font-size:15px}.sh .s{color:var(--mute);font-size:15px}
+#bagbtn{margin-left:auto;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:none;font-weight:500}
+#bagbtn.full{background:var(--blue);border-color:var(--blue);color:#fff}
+.fl{display:flex;gap:6px;flex-wrap:wrap;padding:12px 16px 0}
+.fl button{min-height:40px;padding:0 15px;border-radius:999px;border:1px solid var(--line);background:none;font-size:15px}
+.fl button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.prods{display:grid;gap:10px;padding:12px 16px 16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,140px),1fr))}
+.prod{background:var(--soft);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:3px}
+.prod svg{width:100%;height:auto;max-height:170px;margin-bottom:4px}
+.prod .nm{font-weight:500}.prod .pr{color:var(--mute);font-size:14.5px}
+.prod button{margin-top:6px;min-height:44px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font-weight:500}
+.prod button.added{background:var(--blue);color:#fff}
+.bagbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 16px;background:var(--soft)}
+.small{font-size:14px;color:var(--mute);padding:0 16px 14px;background:var(--soft)}
+</style>
+<article class="stop wide" id="shop" data-ch="5"><span class="node">Shop</span>
+<div class="card">
+<p class="when">Digital transformation</p>
+<h2>We never had a website, so we built one</h2>
+<p>In twelve quarters our store never had a website. You are on it now. Try the shop: add something to your bag.</p>
+<div class="shop">
+<div class="sh"><span class="mark">The Vogue Closet</span><span class="s">Shop</span><button type="button" id="bagbtn" aria-live="polite">Bag · <span id="bagn">0</span></button></div>
+<div class="fl" role="group" aria-label="Filter"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="top" aria-pressed="false">Tops · $28</button><button type="button" data-f="pant" aria-pressed="false">Pants · $37</button></div>
+<div class="prods" id="prods"></div>
+<div class="bagbar"><p id="bagmsg">Your bag is empty. Collect in store at the Shopping Center, or have it delivered.</p><button type="button" class="btn" id="checkout">Checkout</button></div>
+<p class="small">Prototype with sample products. No real orders are placed.</p>
+</div>
+</div></article>
+
+<style>
+.grow{display:grid;gap:10px}
+.gr{border-top:2px solid var(--ink);padding-top:10px}
+.gr h4{font-size:20px}.gr p{color:var(--mute);font-size:15px}
+.steps{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+.stp{background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 14px}
+.stp:first-child{background:var(--blue);color:#fff}
+.stp small{display:block;opacity:.75;font-size:13.5px}
+</style>
+<article class="stop R" id="grow" data-ch="5"><span class="node">Next</span>
+<div class="card">
+<p class="when">What the website grows into</p>
+<h2>Four upgrades, rolled out over a year</h2>
+<div class="grow">
+<div class="gr"><h4>Online store with click-and-collect</h4><p>Sells outside our 10–11 opening hours.</p></div>
+<div class="gr"><h4>Demand forecasting</h4><p>Sales data would have prevented the Q5 sell-out of tops.</p></div>
+<div class="gr"><h4>Loyalty app</h4><p>Replaces $3,209 paper mail-outs with personal offers.</p></div>
+<div class="gr"><h4>Digital payments and real security</h4><p>mada, Apple Pay and RFID tags instead of fake cameras.</p></div>
+</div>
+<div class="steps">
+<div class="stp"><small>0–3 months</small>Website and social shop</div>
+<div class="stp"><small>3–6 months</small>Sales data and forecasting</div>
+<div class="stp"><small>6–12 months</small>Loyalty app and payments</div>
+</div>
+</div></article>
+
+<style>
+.snbc{background:#1c4736;color:#fff}
+.snbc .when{color:rgba(255,255,255,.75)}
+.les{display:grid;gap:0}
+.le{display:grid;gap:4px;padding:12px 0;border-top:1px solid rgba(255,255,255,.25)}
+.le h4{font-size:20px}
+.le p{color:rgba(255,255,255,.78);font-size:15px}.le p:last-child{color:#fff;font-weight:500}
+</style>
+<article class="stop" id="snb" data-ch="5"><span class="node">SNB</span>
+<div class="card snbc">
+<p class="when">What we take back to SNB</p>
+<h2>Five lessons for our roles at the bank</h2>
+<div class="les">
+<div class="le"><h4>Cash flow is not profit</h4><p>Q2 revenue rose 76%, yet cash hit the $2,000 floor.</p><p>Judge SME clients on working capital and seasonality.</p></div>
+<div class="le"><h4>Integrity builds value</h4><p>We reported a bribe, then became Retail Citizen of the Year.</p><p>Compliance and anti-bribery are the basis of customer trust.</p></div>
+<div class="le"><h4>Plan around the season</h4><p>A seasonal playbook made us first in revenue.</p><p>Plan liquidity and campaigns around Ramadan, Eid, back-to-school and payday.</p></div>
+<div class="le"><h4>Test before scaling</h4><p>A cautious first order and market reports before big bets.</p><p>Pilot new products with one segment before a full launch.</p></div>
+<div class="le"><h4>Document the rationale</h4><p>A written rationale every quarter kept five people aligned.</p><p>Clear credit memos, audit trails and handovers.</p></div>
+</div>
+</div></article>
+
+<style>
+.board{display:grid;gap:9px}
+.brow{display:grid;grid-template-columns:1.4em minmax(0,9em) minmax(0,1fr) 2.8em;gap:10px;align-items:center;font-size:15.5px}
+.brow i{display:block;height:26px;border-radius:0 6px 6px 0;background:var(--y1)}
+.brow.us{font-weight:600}.brow.us i{background:var(--blue)}
+.brow span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:520px){.brow{grid-template-columns:1.4em minmax(0,1fr) 2.8em}.brow i{grid-column:2/-1;grid-row:2}}
+.meas{display:flex;flex-wrap:wrap;gap:8px}
+.meas span{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14.5px}
+.meas .w{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+<article class="stop wide finish" id="finish" data-ch="6"><span class="node">Q12</span>
+<div class="card">
+<div class="flag" aria-hidden="true"></div>
+<p class="when">Finish line · Quarter 12, Oct–Dec of year 3</p>
+<h2>First of six teams</h2>
+<div class="board">
+<div class="brow us"><span>1</span><span>The Vogue Closet</span><i style="width:92.8%"></i><span>92.8</span></div>
+<div class="brow"><span>2</span><span>Label &amp; Co.</span><i style="width:88.9%"></i><span>88.9</span></div>
+<div class="brow"><span>3</span><span>Studio 16</span><i style="width:81.7%"></i><span>81.7</span></div>
+<div class="brow"><span>4</span><span>SAKBAH</span><i style="width:70.9%"></i><span>70.9</span></div>
+<div class="brow"><span>5</span><span>FIT</span><i style="width:68.6%"></i><span>68.6</span></div>
+<div class="brow"><span>6</span><span>The Thread Theory</span><i style="width:55.7%"></i><span>55.7</span></div>
+</div>
+<div class="meas"><span class="w">Revenue: 1st, $1,866,624</span><span class="w">Profit: 1st, $105,839</span><span class="w">ROI: 1st, 211.7%</span><span>Stock price: 4th, $37.40</span></div>
+<p class="mute">Weighted score: stock price 30%, cumulative profit 25%, ROI 25%, cumulative revenue 20%. Our best revenue quarter was the last one: $196,627.</p>
+</div></article>
+</main>
+
+<style>
+.end{text-align:center;display:grid;justify-items:center;gap:16px;padding:20px max(4vw,16px) 70px}
+.end .big2{font:italic 500 clamp(26px,3.6vw,36px)/1.2 var(--serif);max-width:24ch}
+</style>
+<footer class="end">
+<div class="logo" role="img" aria-label="The Vogue Closet"><span class="t">The</span><span class="v">Vogue</span><span class="c">Closet</span></div>
+<p class="big2">From last place to first, without discounting our brand or our standards.</p>
+<p>Thank you from Hassan, Nora, Halah, Reema and Layan.</p>
+<p class="mute" style="font-size:14px;max-width:70ch">Source: Entrepreneur Simulation results (Interpretive Simulations), industry ind1, team 04, quarters 1–12. Rowad Programme, Cohort 1, Fall 2026.</p>
+</footer>
+
+<script>
+{
+const Q=['Q1','Q2','Q3','Q4','Q5','Q6','Q7','Q8','Q9','Q10','Q11','Q12'];
+const SE=['Jan–Mar','Apr–Jun','Jul–Sep','Oct–Dec'];
+const sea=i=>`${SE[i%4]}, year ${Math.floor(i/4)+1}`;
+const REV=[67046,118016,143160,180475,129493,165322,171645,189789,149219,171682,184150,196627];
+const PRO=[-9582,3371,10318,12814,5796,9436,10980,14336,9891,11854,13026,13599];
+const STK=[5.5,13.32,23.31,27.42,22.99,29.87,32.05,36.27,33.66,34.59,36.31,37.4];
+const k=(x,d=1)=>(x<0?'−$':'$')+Math.abs(x/1000).toFixed(d)+'K';
+const M={rev:{v:REV,f:x=>k(x),s:x=>k(x,0),l:'revenue'},pro:{v:PRO,f:x=>k(x),s:x=>k(x),l:'profit after tax'},stk:{v:STK,f:x=>'$'+x.toFixed(2),s:x=>'$'+x.toFixed(0),l:'stock price'}};
+let m='rev',sel=11;
+const plot=document.getElementById('plot'),read=document.getElementById('read');
+function draw(){
+const d=M[m].v,mx=Math.max(...d,0),mn=Math.min(...d,0),pad=13,bot=mn<0?11:0,use=100-pad-bot;
+const y=x=>pad+(mx-x)/(mx-mn)*use;
+const wide=plot.clientWidth/12>=46;
+const fixed=[0,3,7,11].filter(i=>Math.abs(i-sel)>1||i===sel);
+plot.innerHTML=d.map((x,i)=>{
+const t=x>=0?y(x):y(0),h=Math.abs(y(x)-y(0));
+const show=wide||fixed.includes(i)||i===sel;
+const lab=show?`<span class="v" style="top:${x<0?`calc(${t+h}% + 4px)`:`calc(${t}% - 21px)`}">${M[m].s(x)}</span>`:'';
+return `<button type="button" class="col" data-i="${i}" aria-pressed="${i===sel}" aria-label="${Q[i]}, ${sea(i)}: ${M[m].f(x)} ${M[m].l}" style="--c:var(--y${Math.floor(i/4)+1})"><span class="bar${x<0?' neg':''}" style="top:${t}%;height:${h}%"></span>${lab}</button>`;
+}).join('')+(mn<0?`<i class="zero" style="top:${y(0)}%"></i>`:'');
+read.innerHTML=`${Q[sel]} · ${sea(sel)}: <b>${M[m].f(d[sel])}</b> ${M[m].l}`;
+}
+plot.addEventListener('click',e=>{const b=e.target.closest('.col');if(b){sel=+b.dataset.i;draw();}});
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{m=b.dataset.m;document.querySelectorAll('.seg button').forEach(o=>o.setAttribute('aria-pressed',o===b));draw();}));
+const plotObs=new ResizeObserver(draw);plotObs.observe(plot);
+
+const H={'Social media':[0,1,1,1,1,1,1,1,1,1,1,1],'Radio':[1,1,0,1,1,0,1,1,0,1,1,1],'Community newspaper':[0,0,1,1,0,1,1,1,1,1,1,1],'Direct mail':[0,0,0,0,0,1,0,0,0,0,0,1]};
+const SALE=['–','10','20','20','10','20','20','20','20','20','20','30'];
+document.getElementById('heat').innerHTML=`<div class="hrow hd" aria-hidden="true">${Q.map(q=>`<span class="c">${q}</span>`).join('')}</div>`+Object.entries(H).map(([n,v])=>`<div class="hrow"><span class="lab">${n}</span>${v.map((x,i)=>`<span class="c${x?' on':''}" title="${Q[i]}: ${x?'running':'off'}"></span>`).join('')}</div>`).join('')+`<div class="hrow"><span class="lab">Sale, % off</span>${SALE.map((s,i)=>`<span class="c${s==='30'?' hot':''}" title="${Q[i]}">${s}</span>`).join('')}</div>`;
+
+const opts=[...document.querySelectorAll('.opt')];let pick=-1;
+opts.forEach(o=>o.addEventListener('click',()=>{pick=+o.dataset.o;opts.forEach(x=>x.setAttribute('aria-checked',x===o));}));
+document.getElementById('reveal').addEventListener('click',()=>{
+const ans=document.getElementById('ans');ans.hidden=false;opts[3].classList.add('ours');
+document.getElementById('match').textContent=pick===3?'You chose the same.':pick===-1?'You did not pick one, so here is ours.':'You chose differently. Here is why we did not.';
+ans.scrollIntoView({behavior:'smooth',block:'nearest'});
+});
+
+const FL={tee:['M40 18Q60 30 80 18L102 28L116 56L100 64L94 52V128H26V52L20 64L4 56L18 28Z','M44 20Q60 34 76 20M30 120H90'],
+shirt:['M42 16H78L100 26L112 116L98 119L92 54V132H28V54L22 119L8 116L20 26Z','M42 16L55 34L60 22ZM78 16L65 34L60 22ZM60 24V132'],
+hood:['M38 24Q60 4 82 24L102 32L114 104L100 107L94 62V114H26V62L20 107L6 104L18 32Z','M46 26Q60 46 74 26M40 88H80L76 106H44ZM54 34V52M66 34V52'],
+wide:['M30 14H90L106 132H66L60 44L54 132H14Z','M30 24H90M44 26L36 130M76 26L84 130'],
+jean:['M34 14H86L92 132H64L60 46L56 132H28Z','M34 24H86M38 24Q42 40 52 36M82 24Q78 40 68 36M60 24V44'],
+cargo:['M33 14H87L94 132H65L60 46L55 132H26Z','M33 24H87M29 66H44V92H31ZM76 66H91L89 92H76ZM26 122H55M65 122H94']};
+const P=[['Boxy tee','White','top','tee','#ffffff','rgba(0,0,0,.4)'],['Poplin shirt','Electric blue','top','shirt','#1e26f4','rgba(255,255,255,.55)'],['Cropped hoodie','Black','top','hood','#151517','rgba(255,255,255,.4)'],['Wide-leg trouser','Stone','pant','wide','#d7d6d1','rgba(0,0,0,.35)'],['Straight jeans','Mid wash','pant','jean','#46628f','rgba(255,255,255,.45)'],['Cargo pant','Graphite','pant','cargo','#77777e','rgba(255,255,255,.45)']];
+const price=t=>t==='top'?28:37;
+const prods=document.getElementById('prods');
+prods.innerHTML=P.map((p,i)=>`<div class="prod" data-t="${p[2]}"><svg viewBox="0 0 120 140" aria-hidden="true"><path d="${FL[p[3]][0]}" style="fill:${p[4]};stroke:var(--gl);stroke-width:1.6;stroke-linejoin:round"/><path d="${FL[p[3]][1]}" style="fill:none;stroke:${p[5]};stroke-width:1.4"/></svg><span class="nm">${p[0]}</span><span class="pr">${p[1]} · $${price(p[2])}</span><button type="button" data-i="${i}">Add to bag</button></div>`).join('');
+let bag=[];const bn=document.getElementById('bagn'),bb=document.getElementById('bagbtn'),msg=document.getElementById('bagmsg');
+function say(last){const tot=bag.reduce((s,i)=>s+price(P[i][2]),0);bn.textContent=bag.length;bb.classList.toggle('full',bag.length>0);
+msg.textContent=bag.length?`${last?`Added ${P[last.i][0].toLowerCase()}. `:''}${bag.length} item${bag.length>1?'s':''}, $${tot}, earning ${tot} Closet points. Ready to collect today at our Shopping Center store.`:'Your bag is empty. Collect in store at the Shopping Center, or have it delivered.';}
+prods.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;bag.push(i);b.classList.add('added');b.textContent='Added';setTimeout(()=>{b.classList.remove('added');b.textContent='Add to bag';},1400);say({i});});
+bb.addEventListener('click',()=>{bag=[];say();});
+document.getElementById('checkout').addEventListener('click',()=>{msg.textContent=bag.length?'Prototype only, so no order was placed. At launch you would pay with mada, Apple Pay or buy now, pay later, then collect in store.':'Add something first. Tops are $28 and pants are $37.';});
+document.querySelectorAll('.fl button').forEach(c=>c.addEventListener('click',()=>{document.querySelectorAll('.fl button').forEach(o=>o.setAttribute('aria-pressed',o===c));const f=c.dataset.f;prods.querySelectorAll('.prod').forEach(p=>p.hidden=f!=='all'&&p.dataset.t!==f);}));
+
+/* ---- the path ---- */
+const J=document.getElementById('journey'),road=document.getElementById('road'),base=document.getElementById('base'),done=document.getElementById('done'),trav=document.getElementById('trav'),bar=document.getElementById('prog');
+const nodes=[...J.querySelectorAll('.node')];
+const chips=[...document.querySelectorAll('#chips a')];
+let samples=[],total=0,pts=[],raf=0,curCh=-1;
+function centres(){const jr=J.getBoundingClientRect();return nodes.map(n=>{const r=n.getBoundingClientRect();return{x:r.left-jr.left+r.width/2,y:r.top-jr.top+r.height/2};});}
+function build(){
+pts=centres();
+const W=J.clientWidth,Hh=J.scrollHeight;
+road.setAttribute('width',W);road.setAttribute('height',Hh);road.setAttribute('viewBox',`0 0 ${W} ${Hh}`);
+const narrow=W<980;
+let d=`M${pts[0].x} ${pts[0].y-60}L${pts[0].x} ${pts[0].y}`;
+for(let i=1;i<pts.length;i++){
+const a=pts[i-1],b=pts[i],dy=b.y-a.y,s=i%2?1:-1,bend=narrow?18*s:0;
+d+=`C${a.x+bend} ${a.y+dy*.45} ${b.x+bend} ${b.y-dy*.45} ${b.x} ${b.y}`;
+}
+base.setAttribute('d',d);done.setAttribute('d',d);
+total=done.getTotalLength();
+done.style.strokeDasharray=`${total} ${total}`;
+samples=[];const n=Math.max(60,Math.ceil(total/14));
+for(let i=0;i<=n;i++){const L=total*i/n,p=done.getPointAtLength(L);samples.push([L,p.x,p.y]);}
+update();
+}
+function update(){
+raf=0;
+if(!samples.length)return;
+const jr=J.getBoundingClientRect();
+const target=innerHeight*.55-jr.top;
+let lo=0,hi=samples.length-1;
+if(target<=samples[0][2])hi=0;else if(target>=samples[hi][2])lo=hi;else{while(hi-lo>1){const mid=(lo+hi)>>1;if(samples[mid][2]<target)lo=mid;else hi=mid;}}
+const s=samples[hi];
+done.style.strokeDashoffset=total-s[0];
+trav.style.transform=`translate(${s[1]}px,${s[2]}px)`;
+bar.style.width=(s[0]/total*100).toFixed(1)+'%';
+let ch=-1;
+nodes.forEach((n,i)=>{const on=pts[i]&&pts[i].y<=s[2]+1;n.classList.toggle('on',on);if(on)ch=+n.parentElement.dataset.ch;});
+if(ch!==curCh){curCh=ch;chips.forEach(a=>{if(+a.dataset.ch===ch){a.setAttribute('aria-current','location');const c=a.parentElement;c.scrollTo({left:a.offsetLeft-c.offsetLeft-12,behavior:'smooth'});}else a.removeAttribute('aria-current');});}
+}
+addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(update);},{passive:true});
+const roadObs=new ResizeObserver(()=>build());roadObs.observe(J);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(build);
+build();
+}
+</script>
+</body>
+</html>
