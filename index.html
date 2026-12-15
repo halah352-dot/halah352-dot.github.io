@@ -65,7 +65,7 @@ canvas#gl{position:fixed;inset:0;width:100vw;height:100vh;height:100svh;display:
 .board em{font-style:normal;color:var(--mid);font-size:12px;margin-left:auto}
 .cta{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;background:var(--verm);color:#fff;text-decoration:none;font-weight:900;font-size:17px;border-radius:14px;padding:14px;box-shadow:0 10px 26px rgba(255,79,49,.5);animation:pulse 1.6s ease-in-out infinite}
 @keyframes pulse{50%{transform:scale(1.035);box-shadow:0 14px 36px rgba(255,79,49,.7)}}
-.say{position:fixed;z-index:12;left:0;top:0;transform:translate(-10%,-100%);opacity:0;pointer-events:none;background:#fff;color:var(--ink);font-weight:900;font-size:14px;padding:9px 13px;border-radius:16px 16px 16px 4px;white-space:nowrap;box-shadow:0 10px 26px rgba(0,0,0,.3);transition:opacity .25s}
+.say{position:fixed;z-index:12;left:0;top:0;max-width:min(80vw,320px);white-space:normal!important;line-height:1.25;opacity:0;pointer-events:none;background:#fff;color:var(--ink);font-weight:900;font-size:14px;padding:9px 13px;border-radius:16px 16px 16px 4px;box-shadow:0 10px 26px rgba(0,0,0,.3);transition:opacity .25s}
 .say.on{opacity:1}
 .prog{position:fixed;left:18px;right:18px;bottom:calc(env(safe-area-inset-bottom) + 14px);z-index:16;height:20px}
 .prog .ln{position:absolute;left:6px;right:6px;top:8px;height:3px;background:rgba(255,255,255,.3);border-radius:3px}
@@ -465,7 +465,7 @@ function frame(){
  const fw=Math.sin(Math.PI*f);
  const fp=V(sara.position.x+2.0,2.3,z+5.2),fl=V(sara.position.x,1.3,z-3.5);
  tmpP.lerp(fp,fw*.85);tmpL.lerp(fl,fw*.85);
- if(portrait){const pf=(A.pf||1.12)+((B.pf||1.12)-(A.pf||1.12))*e;const dir=tmpP.clone().sub(tmpL);tmpP.copy(tmpL).add(dir.multiplyScalar(pf))}
+ if(portrait){const pf=(A.pf||1.3)+((B.pf||1.3)-(A.pf||1.3))*e;tmpL.x*=.6;const dir=tmpP.clone().sub(tmpL);tmpP.copy(tmpL).add(dir.multiplyScalar(pf))}
  camera.position.lerp(tmpP,Math.min(1,dt*5));camL.lerp(tmpL,Math.min(1,dt*5));
  camera.position.y+=Math.sin(phase*.5)*.01*amp;camera.lookAt(camL);
  // per-room activity
@@ -479,7 +479,11 @@ function frame(){
  if(near!==lastNear){lastNear=near;room.textContent=ROOMS[near];say.textContent=SAYS[near]}
  hint.style.opacity=s<.08?1:0;
  const hp=new THREE.Vector3(0,2.15,0).applyMatrix4(sara.matrixWorld).project(camera);
- say.style.left=((hp.x*.5+.5)*innerWidth)+'px';say.style.top=((-hp.y*.5+.5)*innerHeight)+'px';
+ {const sw=say.offsetWidth,sh=say.offsetHeight,hx=(hp.x*.5+.5)*innerWidth,hy=(-hp.y*.5+.5)*innerHeight;
+ const oc=cards.find(c=>c.classList.contains('on'));const ct=portrait&&oc?oc.getBoundingClientRect().top:innerHeight;
+ const rt=room.getBoundingClientRect().bottom+12;
+ let x=hx-sw*.25,y=hy-sh-8;x=Math.max(12,Math.min(innerWidth-sw-12,x));y=Math.max(rt,Math.min(ct-sh-14,y));
+ say.style.left=x+'px';say.style.top=y+'px';}
  say.classList.toggle('on',Math.abs(s-near)<.1&&amp<.3&&s>.08);
  pfill.style.width=`calc((100% - 12px) * ${s/(N-1)})`;dots.forEach((dt_,i)=>dt_.classList.toggle('done',s>=i-.02));
  if(near===N-1&&Math.abs(s-near)<.15&&!fired){fired=true;burst()}
